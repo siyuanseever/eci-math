@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "3178daf25c4485efc0927b878f0623ec05ec642039e101b7acea1ef0e0241be3",
+  "rows": 3024,
+  "models": 266,
+  "benchmarks": 57,
+  "seed": 12345,
+  "machine": "macOS-26.5.2-arm64-arm-64bit",
+  "packages": {
+    "eci": "0.2.0",
+    "pymc": "6.3.2",
+    "pytensor": "3.3.2",
+    "arviz": "1.3.0",
+    "numpy": "2.5.3"
+  },
+  "runs": {
+    "two_stage": {
+      "seconds": 212.24803695781156,
+      "stage": "pilot",
+      "attempts": [
+        {
+          "stage": "pilot",
+          "tune": 500,
+          "draws": 1000,
+          "divergences": 0,
+          "max_rhat": 1.0084463006135147,
+          "min_ess": 1034.2935818131382
+        }
+      ],
+      "passed": true
+    },
+    "diagonal": {
+      "seconds": 1996.8739768748637,
+      "stage": "cold",
+      "attempts": [
+        {
+          "stage": "cold",
+          "tune": 1000,
+          "draws": 4000,
+          "divergences": 1936,
+          "max_rhat": 1.6466359447577612,
+          "min_ess": 6.551284964942202
+        }
+      ],
+      "passed": false
+    }
+  },
+  "differences": {
+    "eci": {
+      "median_abs_delta": 0.18508544481579747,
+      "p95_abs_delta": 157.48901982444391,
+      "max_abs_delta": 226.70951015650067,
+      "max_model": "Cerebras-GPT-13B"
+    },
+    "eci_ci_low": {
+      "median_abs_delta": 0.19097354693931834,
+      "p95_abs_delta": 762.8990639769615,
+      "max_abs_delta": 1118.4739890909966,
+      "max_model": "Cerebras-GPT-13B"
+    },
+    "eci_ci_high": {
+      "median_abs_delta": 0.21510934422093442,
+      "p95_abs_delta": 1.3833768650464713,
+      "max_abs_delta": 256.4279948590658,
+      "max_model": "DeepSeek-V2 (MoE-236B, May 2024)"
+    }
+  }
+}

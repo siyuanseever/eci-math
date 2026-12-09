@@ -1,0 +1,10 @@
+model,benchmark,model_version,raw_score,random_baseline,score_ceiling,normalized_score
+Claude 3.5 Sonnet,GPQA diamond,claude-3-5-sonnet-20240620,0.5404040404040404,0.25,0.97,0.40333894500561174
+Claude 3.5 Sonnet,WeirdML,claude-3-5-sonnet-20240620,0.3097,0.0,1.0,0.3097
+GPT-5,GPQA diamond,gpt-5-2025-08-07_high,0.8617424242424242,0.25,0.97,0.8496422558922558
+GPT-5,WeirdML,gpt-5-2025-08-07_high,0.6070000000000001,0.0,1.0,0.6070000000000001
+Claude Sonnet 4,GPQA diamond,claude-sonnet-4-20250514_59K,0.7918781725888325,0.25,0.97,0.7526085730400452
+Claude Sonnet 4,WeirdML,claude-sonnet-4-20250514_16K,0.4611,0.0,1.0,0.4611
+Claude 3.5 Sonnet,SimpleBench,claude-3-5-sonnet-20240620,0.275,0.1666666666666666,1.0,0.1300000000000001
+GPT-5,SimpleBench,gpt-5-2025-08-07_high,0.5670000000000001,0.1666666666666666,1.0,0.4804000000000001
+Claude Sonnet 4,SimpleBench,claude-sonnet-4-20250514_12K,0.455,0.1666666666666666,1.0,0.34600000000000014

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/.venv/
+/benchmark_data.zip
+/eci-public/
+/eci-results*/

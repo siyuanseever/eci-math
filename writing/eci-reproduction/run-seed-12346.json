@@ -1,0 +1,32 @@
+{
+  "archive_sha256": "3178daf25c4485efc0927b878f0623ec05ec642039e101b7acea1ef0e0241be3",
+  "rows": 3024,
+  "models": 266,
+  "benchmarks": 57,
+  "seed": 12346,
+  "machine": "macOS-26.5.2-arm64-arm-64bit",
+  "packages": {
+    "eci": "0.2.0",
+    "pymc": "6.3.2",
+    "pytensor": "3.3.2",
+    "arviz": "1.3.0",
+    "numpy": "2.5.3"
+  },
+  "runs": {
+    "diagonal": {
+      "seconds": 300.8358952081762,
+      "stage": "cold",
+      "attempts": [
+        {
+          "stage": "cold",
+          "tune": 1000,
+          "draws": 4000,
+          "divergences": 0,
+          "max_rhat": 1.0321824529441288,
+          "min_ess": 100.14069975930029
+        }
+      ],
+      "passed": false
+    }
+  }
+}
